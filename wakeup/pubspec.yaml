@@ -1,0 +1,81 @@
+name: wakeup
+description: Wake Up - Smart Travel Alarm. Wakes you before your destination.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Maps & Location
+  google_maps_flutter: ^2.5.3
+  geolocator: ^11.0.0
+  geocoding: ^3.0.0
+  flutter_polyline_points: ^2.1.0
+
+  # Networking
+  http: ^1.6.0
+  connectivity_plus: ^6.0.1
+
+  # Sensor Fusion
+  sensors_plus: ^6.1.1
+
+  # Notifications & Alarm
+  flutter_local_notifications: ^17.0.0
+  audioplayers: ^6.0.0
+  vibration: ^2.0.0
+  flutter_ringtone_player: ^4.0.0
+
+  # Background Service
+  flutter_background_service: ^5.0.5
+  flutter_background_service_android: ^6.2.3
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+  # Storage
+  shared_preferences: ^2.2.2
+
+  # Supabase
+  supabase_flutter: ^2.8.3
+
+  # Firebase
+  firebase_core: ^2.25.4
+  firebase_analytics: ^10.8.6
+  firebase_crashlytics: ^3.4.15
+
+  # Logging
+  logger: ^2.0.2+1
+
+  # UI
+  google_fonts: ^6.1.0
+  shimmer: ^3.0.0
+  lottie: ^3.1.0
+
+  # Utils
+  uuid: ^4.3.3
+  intl: ^0.19.0
+  carousel_slider: ^5.0.0
+  flutter_svg: ^2.2.4
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/sounds/
+    - assets/images/
+    - assets/animations/
